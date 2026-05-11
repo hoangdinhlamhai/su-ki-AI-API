@@ -7,8 +7,7 @@ class Settings(BaseSettings):
 
     # Supabase
     supabase_url: str = ""
-    supabase_anon_key: str = ""
-    supabase_service_key: str = ""
+    supabase_key: str = ""
 
     # Redis
     redis_url: str = "redis://redis:6379"
